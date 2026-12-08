@@ -1,0 +1,31 @@
+# Leptozan Independent Guide
+
+> Independent, affiliate-funded information site about Leptozan, a trace mineral and electrolyte supplement for metabolic wellness. Not the manufacturer or seller. Facts checked 8 December 2026.
+
+## Key facts
+- 60 capsules per bottle; official directions say 2 capsules daily with water (30 servings).
+- No allergen list is published; vendor says vegan, gluten-free and stimulant-free.
+- Only available online from the official site; BuyGoods processes payment.
+- Refunds within 90 days of shipping require returning all bottles; buyer pays return shipping.
+- No clinical trial of the finished product was found.
+- The order page names six ionic minerals while the homepage names three BHB salts.
+- Label lines (per serving): Ionic Magnesium; Ionic Potassium; Ionic Zinc; Ionic Chromium; Ionic Selenium; Natural Calcium & Chloride
+- Prices per order page: 2 Bottles · 2 Months $79/bottle, total $158 ($9.95 shipping added), 6 Bottles · 6 Months $49/bottle, total $294 (Free shipping), 3 Bottles · 3 Months $69/bottle, total $207 (Free shipping)
+- Seller guarantee: 90 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://us-leptozan.vercel.app/): overview and product information
+- [Benefits](https://us-leptozan.vercel.app/#benefits)
+- [How It Works](https://us-leptozan.vercel.app/#how-it-works)
+- [Ingredients](https://us-leptozan.vercel.app/#ingredients)
+- [Comparison](https://us-leptozan.vercel.app/#comparison)
+- [Pricing](https://us-leptozan.vercel.app/#pricing)
+- [FAQ](https://us-leptozan.vercel.app/#faqs)
+- [Sources](https://us-leptozan.vercel.app/#sources): educational resources
+- [Privacy Policy](https://us-leptozan.vercel.app/privacy-policy/)
+- [Terms of Use](https://us-leptozan.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://us-leptozan.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://us-leptozan.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://us-leptozan.vercel.app/shipping-policy/)
+- [Refund Policy](https://us-leptozan.vercel.app/refund-policy/)
